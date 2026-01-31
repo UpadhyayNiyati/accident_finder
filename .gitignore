@@ -1,0 +1,10 @@
+.env
+uploads/
+__pycache__/
+*.pyc
+instance/
+venv/
+migrations/
+*.sqlite3
+.DS_Store
+.idea/
